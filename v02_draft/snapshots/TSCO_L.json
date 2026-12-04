@@ -3,16 +3,16 @@
  "name": "TESCO PLC ORD 6 1/3P",
  "sector": "Consumer Defensive",
  "industry": "Grocery Stores",
- "price": 535.0,
+ "price": 541.4,
  "price_ccy": "GBp",
  "fin_ccy": "GBP",
- "shares": 6190520978,
+ "shares": 6191749226,
  "eps_ps": 30.0,
  "bvps_ps": 186.0,
- "pb": 2.876344,
- "div_yield": 0.0271,
- "mkt_cap": 33119285248,
- "fetched_at": "2026-11-30T17:39:55.726641+00:00",
+ "pb": 2.9107528,
+ "div_yield": 0.027200000000000002,
+ "mkt_cap": 33522130944,
+ "fetched_at": "2026-12-04T06:30:33.361055+00:00",
  "source": "live",
  "approximate": false,
  "fcf_hist": [
@@ -46,12 +46,7 @@
   1700000000.0
  ],
  "lease_principal_hist": [],
- "shares_hist": [
-  6606000000.0,
-  6918000000.0,
-  7176000000.0,
-  7482000000.0
- ],
+ "shares_hist": [],
  "total_assets_hist": [
   39474000000.0,
   38890000000.0,

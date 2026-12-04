@@ -3,16 +3,16 @@
  "name": "KINGFISHER PLC ORD 15 5/7P",
  "sector": "Consumer Cyclical",
  "industry": "Home Improvement Retail",
- "price": 367.7,
+ "price": 367.3,
  "price_ccy": "GBp",
  "fin_ccy": "GBP",
- "shares": 1608666475,
+ "shares": 1608534997,
  "eps_ps": 18.0,
  "bvps_ps": 364.5,
- "pb": 1.0087792,
- "div_yield": 0.033,
- "mkt_cap": 5915066880,
- "fetched_at": "2026-11-30T17:40:01.710267+00:00",
+ "pb": 1.0076817,
+ "div_yield": 0.0338,
+ "mkt_cap": 5908149248,
+ "fetched_at": "2026-12-04T06:30:37.238155+00:00",
  "source": "live",
  "approximate": false,
  "fcf_hist": [
@@ -46,12 +46,7 @@
   582000000.0
  ],
  "lease_principal_hist": [],
- "shares_hist": [
-  1776000000.0,
-  1867000000.0,
-  1921000000.0,
-  2002000000.0
- ],
+ "shares_hist": [],
  "total_assets_hist": [
   11398000000.0,
   11443000000.0,

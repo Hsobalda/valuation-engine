@@ -3,16 +3,16 @@
  "name": "EASYJET PLC ORD 27 2/7P",
  "sector": "Industrials",
  "industry": "Airlines",
- "price": 689.0,
+ "price": 693.0,
  "price_ccy": "GBp",
  "fin_ccy": "GBP",
  "shares": 747526182,
  "eps_ps": 3.0,
  "bvps_ps": 529.6999999999999,
- "pb": 1.3007362,
- "div_yield": 0.0191,
- "mkt_cap": 5150455808,
- "fetched_at": "2026-11-30T17:39:57.792251+00:00",
+ "pb": 1.3082876,
+ "div_yield": 0.019,
+ "mkt_cap": 5180356608,
+ "fetched_at": "2026-12-04T06:30:34.621521+00:00",
  "source": "live",
  "approximate": false,
  "fcf_hist": [
@@ -46,12 +46,7 @@
   564000000.0
  ],
  "lease_principal_hist": [],
- "shares_hist": [
-  764000000.0,
-  759000000.0,
-  758000000.0,
-  753000000.0
- ],
+ "shares_hist": [],
  "total_assets_hist": [
   11507000000.0,
   11035000000.0,
