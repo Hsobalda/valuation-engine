@@ -3,16 +3,16 @@
  "name": "Pepsico, Inc.",
  "sector": "Consumer Defensive",
  "industry": "Beverages - Non-Alcoholic",
- "price": 137.64,
+ "price": 134.17,
  "price_ccy": "USD",
  "fin_ccy": "USD",
  "shares": 1362741092,
- "eps_ps": 7.95,
+ "eps_ps": 7.91,
  "bvps_ps": 16.343,
- "pb": 8.421954,
- "div_yield": 0.042800000000000005,
- "mkt_cap": 187567685632,
- "fetched_at": "2026-12-07T17:46:21.461803+00:00",
+ "pb": 8.209631,
+ "div_yield": 0.0432,
+ "mkt_cap": 182838968320,
+ "fetched_at": "2026-12-10T21:33:26.870906+00:00",
  "source": "live",
  "approximate": false,
  "fcf_hist": [
@@ -46,12 +46,7 @@
   3280000000.0
  ],
  "lease_principal_hist": [],
- "shares_hist": [
-  1373000000.0,
-  1378000000.0,
-  1383000000.0,
-  1387000000.0
- ],
+ "shares_hist": [],
  "total_assets_hist": [
   107399000000.0,
   99467000000.0,
@@ -76,12 +71,7 @@
   31647000000.0,
   26785000000.0
  ],
- "revenue_hist": [
-  93925000000.0,
-  91854000000.0,
-  91471000000.0,
-  86392000000.0
- ],
+ "revenue_hist": [],
  "cogs_hist": [
   43066000000.0,
   41744000000.0,
@@ -90,8 +80,8 @@
  ],
  "ebit": 11365000000.0,
  "interest": 1121000000.0,
- "revenue": 93925000000.0,
- "ebitda": 15543000000.0,
+ "revenue": null,
+ "ebitda": null,
  "tax": 1949000000.0,
  "total_assets": 107399000000.0,
  "total_equity": 20406000000.0,

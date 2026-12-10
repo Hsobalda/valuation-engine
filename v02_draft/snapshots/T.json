@@ -3,16 +3,16 @@
  "name": "AT&T Inc.",
  "sector": "Communication Services",
  "industry": "Telecom Services",
- "price": 23.115,
+ "price": 22.47,
  "price_ccy": "USD",
  "fin_ccy": "USD",
  "shares": 6736473433,
- "eps_ps": 1.87,
+ "eps_ps": 1.82,
  "bvps_ps": 15.792,
- "pb": 1.4637158,
+ "pb": 1.4228723,
  "div_yield": 0.048499999999999995,
- "mkt_cap": 155713585152,
- "fetched_at": "2026-12-07T17:46:26.771453+00:00",
+ "mkt_cap": 151368564736,
+ "fetched_at": "2026-12-10T21:33:30.858679+00:00",
  "source": "live",
  "approximate": false,
  "fcf_hist": [
@@ -46,12 +46,7 @@
   18021000000.0
  ],
  "lease_principal_hist": [],
- "shares_hist": [
-  7179000000.0,
-  7204000000.0,
-  7258000000.0,
-  7587000000.0
- ],
+ "shares_hist": [],
  "total_assets_hist": [
   420198000000.0,
   394795000000.0,
@@ -76,12 +71,7 @@
   51127000000.0,
   56173000000.0
  ],
- "revenue_hist": [
-  125648000000.0,
-  122336000000.0,
-  122428000000.0,
-  120741000000.0
- ],
+ "revenue_hist": [],
  "cogs_hist": [
   50820000000.0,
   49221000000.0,
@@ -90,8 +80,8 @@
  ],
  "ebit": 33811000000.0,
  "interest": 6804000000.0,
- "revenue": 125648000000.0,
- "ebitda": 54697000000.0,
+ "revenue": null,
+ "ebitda": null,
  "tax": 3621000000.0,
  "total_assets": 420198000000.0,
  "total_equity": 110533000000.0,

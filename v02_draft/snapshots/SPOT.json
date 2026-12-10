@@ -3,16 +3,16 @@
  "name": "Spotify Technology S.A.",
  "sector": "Communication Services",
  "industry": "Internet Content & Information",
- "price": 643.09,
+ "price": 635.77,
  "price_ccy": "USD",
  "fin_ccy": "EUR",
  "shares": 205525454,
- "eps_ps": 16.4,
+ "eps_ps": 16.45,
  "bvps_ps": 47.779053,
- "pb": 13.459664,
+ "pb": 13.306459,
  "div_yield": null,
- "mkt_cap": 132171374592,
- "fetched_at": "2026-12-07T17:46:23.322880+00:00",
+ "mkt_cap": 130666921984,
+ "fetched_at": "2026-12-10T21:33:28.290506+00:00",
  "source": "live",
  "approximate": false,
  "fcf_hist": [
@@ -46,12 +46,7 @@
   171000000.0
  ],
  "lease_principal_hist": [],
- "shares_hist": [
-  210509173.0,
-  206990369.0,
-  194732304.0,
-  195846362.0
- ],
+ "shares_hist": [],
  "total_assets_hist": [
   15015000000.0,
   12005000000.0,
@@ -76,12 +71,7 @@
   4090000000.0,
   3516000000.0
  ],
- "revenue_hist": [
-  17186000000.0,
-  15673000000.0,
-  13247000000.0,
-  11727000000.0
- ],
+ "revenue_hist": [],
  "cogs_hist": [
   11690000000.0,
   10949000000.0,
@@ -90,8 +80,8 @@
  ],
  "ebit": 2255000000.0,
  "interest": 31000000.0,
- "revenue": 17186000000.0,
- "ebitda": 2357000000.0,
+ "revenue": null,
+ "ebitda": null,
  "tax": 12000000.0,
  "total_assets": 15015000000.0,
  "total_equity": 8329000000.0,
@@ -101,5 +91,5 @@
  "current_liab": 6085000000.0,
  "retained_earnings": -832000000.0,
  "long_term_debt": 1539000000.0,
- "fx": 1.0870746
+ "fx": 1.0763104
 }
