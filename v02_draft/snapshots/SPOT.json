@@ -3,16 +3,16 @@
  "name": "Spotify Technology S.A.",
  "sector": "Communication Services",
  "industry": "Internet Content & Information",
- "price": 612.74,
+ "price": 618.62,
  "price_ccy": "USD",
  "fin_ccy": "EUR",
  "shares": 205525454,
- "eps_ps": 16.4,
+ "eps_ps": 16.41,
  "bvps_ps": 47.779053,
- "pb": 12.824449,
+ "pb": 12.947515,
  "div_yield": null,
- "mkt_cap": 125933666304,
- "fetched_at": "2026-12-24T12:54:58.632492+00:00",
+ "mkt_cap": 127142158336,
+ "fetched_at": "2026-12-28T14:59:56.782130+00:00",
  "source": "live",
  "approximate": false,
  "fcf_hist": [
@@ -101,5 +101,5 @@
  "current_liab": 6085000000.0,
  "retained_earnings": -832000000.0,
  "long_term_debt": 1539000000.0,
- "fx": 1.0696331
+ "fx": 1.0672358
 }
